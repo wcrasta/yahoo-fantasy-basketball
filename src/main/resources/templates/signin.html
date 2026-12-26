@@ -1,80 +1,73 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="description" content="Free Fantasy Basketball Tools">
-  <meta name="keywords" content="Fantasy Basketball, Yahoo">
-  <meta name="author" content="Warren Crasta">
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <title>Fantasy Basketball Tools</title>
-
-  <link rel="icon" type="image/png" href="/images/favicon.png"/>
-
-  <!-- Global site tag (gtag.js) - Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JZ9VG9K2M0"></script>
-  <script>
-    globalThis.dataLayer = globalThis.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'G-JZ9VG9K2M0');
-
-
-
-  </script>
-
-  <link rel="stylesheet"
-        href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
-        integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm"
-        crossorigin="anonymous">
-  <link rel="stylesheet" href="/css/signin.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Fantasy Basketball Tools has retired. A thank-you from Warren Crasta.">
+<title>Thank you! · Fantasy Basketball Tools</title>
+<link rel="icon" href="/images/favicon.png">
+<style>
+* { box-sizing:border-box }
+body {
+  margin:0; min-height:100vh; min-height:100svh;
+  display:flex; flex-direction:column; align-items:center;
+  background:#080404; color:white; text-align:center;
+  font:clamp(16px,2.1vh,21px)/1.42 system-ui,sans-serif;
+}
+.rafters {
+  width:100%; height:clamp(155px,30vh,390px);
+  background:url(/images/jersey.jpg) center top / auto 100% no-repeat;
+  mask-image:linear-gradient(to right,transparent,black 13%,black 87%,transparent),
+             linear-gradient(black 78%, transparent);
+  mask-composite:intersect;
+}
+main { margin:auto 0; width:min(40em,90%); position:relative; z-index:1 }
+h1,h2,p { margin:0; text-wrap:balance }
+h1 { font-size:clamp(21px,3.35vh,34px); line-height:1.2 }
+.dates {
+  display:flex; justify-content:center; align-items:center; gap:1.3em;
+  font-weight:600; font-size:.77em; letter-spacing:.18em; text-transform:uppercase;
+  margin:.8em 0;
+}
+.dates::before,.dates::after { content:""; width:2em; height:1px; background:currentColor }
+h2 { font-size:2.35em; line-height:1.12; letter-spacing:-.03em }
+p { margin-top:.75em }
+strong { font-size:1.25em }
+a { color:inherit; text-underline-offset:.15em }
+a:hover,a:focus-visible { color:#edceff }
+footer {
+  width:100%; height:clamp(128px,22vh,330px); margin-top:.35em;
+  position:relative; display:flex; align-items:end; justify-content:center;
+  isolation:isolate; font-size:.85em;
+}
+footer::before {
+  content:""; position:absolute; inset:-78% 0 2.5em; z-index:-1;
+  background:url(/images/bg.jpg) center bottom / auto 143% no-repeat;
+  mask-image:linear-gradient(transparent 0%,#0004 33%,black 61%,black 84%,transparent 100%),
+             linear-gradient(to right,transparent,black 20%,black 80%,transparent);
+  mask-composite:intersect;
+}
+footer a { padding:.6em 1em; text-shadow:0 1px 5px black }
+@media(max-width:700px) {
+  body { font-size:16px }
+  .rafters { height:clamp(145px,21vh,215px) }
+  h1 { font-size:clamp(20px,6vw,26px) }
+  h2 { font-size:2em }
+  footer { height:145px }
+}
+</style>
 </head>
-
-<body class="text-center">
-<div class="cover-container d-flex h-100 p-3 mx-auto flex-column">
-  <header class="masthead mb-auto">
-    <div class="inner">
-      <nav class="nav nav-masthead justify-content-center">
-        <a class="nav-link active" href="/signin">Home</a>
-        <a class="nav-link" href="/examples">Examples</a>
-        <a class="nav-link" href="/contact">Contact</a>
-      </nav>
-    </div>
-  </header>
-
-  <main role="main" class="inner cover">
-    <h1 class="cover-heading">Fantasy Basketball Tools</h1>
-    <p class="lead">Free tools to make your fantasy basketball league more interesting.
-      <br/>An
-      equivalent for ESPN users is <a href="https://espnfantasy.warrencrasta.com/" target="_blank"
-                                      rel="noopener"><u>here</u></a>.
-    </p>
-    <p class="service-notice" role="note">
-      <strong>Update &mdash; <time datetime="2026-11-06">November 6, 2026</time></strong><br/>
-      The app is temporarily unavailable while we wait for Yahoo&rsquo;s permission to access
-      fantasy league data. I submitted the request on October 25 and have followed up with
-      their team. I&rsquo;ll post updates here.
-      My apologies for the interruption, and thanks for your patience and support over the years.
-    </p>
-  </main>
-
-  <footer class="mt-auto">
-    <div class="inner">
-      <p>Tools created by <a href="https://www.linkedin.com/in/warrencrasta/" target="_blank" rel="noopener"><u>Warren Crasta</u></a>.
-        Project available on <a href="https://github.com/wcrasta/yahoo-fantasy-basketball"
-                             target="_blank" rel="noopener"><u>GitHub</u></a>.</p>
-    </div>
-  </footer>
-</div>
-
-<script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
-        integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN"
-        crossorigin="anonymous"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"
-        integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q"
-        crossorigin="anonymous"></script>
-<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"
-        integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl"
-        crossorigin="anonymous"></script>
+<body>
+<div class="rafters" role="img" aria-label="A purple FANTASY jersey, number 20, hangs above the hoop."></div>
+<main>
+  <h1>Fantasy Basketball Tools</h1>
+  <div class="dates">December 2020 – 2026</div>
+  <h2>Thank you!</h2>
+  <p>When I launched Fantasy Basketball Tools in December 2020, it was the first of its kind. Today, there are plenty of great alternatives, and with AI making it easier than ever to build your own tools, I’ve decided it’s time to retire the site.</p>
+  <p>If you’re looking for an alternative, I’ve personally used <a href="https://www.lineupexperts.com/">LineupExperts</a>.</p>
+  <p>It’s been incredibly rewarding to see so many of you use something I built, season after season. Thank you for all the feedback, kind words, and support over the years.</p>
+  <p>With love,<br><strong>Warren Crasta</strong></p>
+</main>
+<footer><a href="https://github.com/wcrasta/yahoo-fantasy-basketball">View on GitHub</a></footer>
 </body>
 </html>
